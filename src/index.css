@@ -1,0 +1,370 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+.upper-nav{
+  height: 15vh;
+}
+.log-in{
+  height: 7vh;
+  width: 7vw;
+  border: none;
+  outline: none;
+  border-radius: 0.5rem;
+  background-color: #397279;
+  font-weight: 600;
+   transition: background-color 0.3s ease;
+}
+.home-img{
+  height: 85vh;
+  width: 98.8vw;
+  /* background-image: url(../public//images/front-img.jpg); */
+  background-image: url(https://img.freepik.com/free-photo/medical-banner-with-doctor-working-laptop_23-2149611211.jpg?semt=ais_se_enriched&w=740&q=80);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  align-items: start;
+  justify-content: center;
+  flex-direction: column;
+}
+.writing{
+  margin-left: 5rem;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  
+}
+.writing-2{
+  margin-top: 1rem;
+  
+}
+.log-out{
+  height: 7vh;
+  width: 7vw;
+  border: none;
+  outline: none;
+  border-radius: 0.5rem;
+  background-color: #397279
+  ;
+  font-weight: 600;
+  margin-right: 5rem;
+  transition: background-color 0.3s ease;
+}
+.log-out:hover{
+  background-color: black;
+  color: white;
+}
+.log-in:hover{
+  background-color: black;
+  color: white;
+}
+.home-inner-1{
+  width: 97vw;
+  height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 2px;
+}
+.cards{
+  height: 70%;
+  width: 25%;
+  background-color: #6FB4BB;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.arrows{
+  height:7%;
+  width: 4%;
+  
+
+}
+.arrows i{
+  width: 100%;
+ 
+}
+
+
+.footer{
+  height: 20vh;
+  width:98.8vw ;
+  background-color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.footer h4{
+  color: white;
+}
+.header{
+  height: 15vh;
+  width: 98.7;
+  /* background-color: #d3275b; */
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 25rem;
+}
+.dash-img{
+  height: 6rem;
+  width: 6rem;
+}
+.dash-img img{
+ width: 100%;
+ height: 100%;
+}
+.head-text{
+ 
+  font-weight: bold;
+  text-align: center;
+
+  
+  background: linear-gradient(to right,  rgb(103, 102, 102),#6FB4BB,rgb(61, 60, 60)); 
+ 
+
+ 
+  -webkit-background-clip: text; 
+  background-clip: text;
+
+ 
+  -webkit-text-fill-color: transparent; 
+  color: transparent; 
+}
+.access-level{
+  background-color: #6FB4BB;
+}
+ .sidebar {
+  width: 220px;
+  height: 80vh;
+ background: linear-gradient(to bottom,  rgb(103, 102, 102),#6FB4BB,rgb(61, 60, 60)); 
+  color: white;
+  padding: 5px;
+  border-bottom-right-radius: 1rem;
+  border-top-right-radius: 1rem;
+  border-bottom-left-radius: 1rem;
+  border-top-left-radius: 1rem;
+ 
+}
+
+.sidebar-title {
+  font-size: 20px;
+  margin-bottom: 30px;
+  text-align: center;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar-menu li  {
+  padding: 10px 8px;
+  margin-bottom: 5px;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: 0.3s;
+  font-size: 16px;
+}
+.sidebar-menu li a {
+  color: white;
+  text-decoration: none;
+  display: block;
+  padding: 5px 10px;
+}
+
+.sidebar-menu li a:hover {
+  background-color: #397279;
+  border-radius: 6px;
+  padding-left: 18px;
+  transition: 0.2s;
+}
+.fields{
+  height: 30%;
+  width: 100%;
+  /* background-color: red; */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.fields input{
+  height: 2.5rem;
+  width: 18%;
+  border: 2px solid transparent;
+  outline: none;
+  border-radius: 0.5rem;
+  padding-left: 3px;
+   background-image: linear-gradient(white, white), /* Inner white background */
+  linear-gradient(to right, #ffafc7, #73d7ee, #613915); /* Your gradient */
+  background-origin: border-box; 
+  background-clip: padding-box, border-box; 
+  margin:0px 3px;
+
+}
+select{
+  height: 2.5rem;
+   border: 2px solid transparent;
+  outline: none;
+  border-radius: 0.5rem;
+  margin: 3px;
+   background-image: linear-gradient(white, white), /* Inner white background */
+  linear-gradient(to right, #ffafc7, #73d7ee, #613915); /* Your gradient */
+  background-origin: border-box; 
+  background-clip: padding-box, border-box; 
+ 
+}
+.add{
+   height: 2.5rem;
+   width: 10%;
+   border: 2px solid transparent;
+  outline: none;
+  border-radius: 0.5rem;
+  padding-left: 3px;
+   background-image: linear-gradient(white, white), /* Inner white background */
+  linear-gradient(to right, #ffafc7, #73d7ee, #613915); /* Your gradient */
+  background-origin: border-box; 
+  background-clip: padding-box, border-box; 
+}
+.delete{
+  height: 2.5rem;
+  width:40%;
+  border: 2px solid #dc3545;
+  outline: none;
+  border-radius: 0.5rem;
+  margin-left: 3px;
+  background-color: #e78582;
+   
+}
+.delete:hover{
+background-color: #dc3545;
+  color: white;
+}
+
+.delete-rep {
+   height: 2.5rem;
+  width:45%;
+  background-color: #e78582;
+
+ 
+ 
+  outline: none;
+  border-radius: 0.5rem;
+  margin-left: 3px;
+  border: 2px solid #dc3545;
+  transition: background-color 0.3s ease;
+}
+.delete-rep:hover{
+  background-color: #dc3545;
+  color: white;
+}
+.csv-btn{
+   height: 2.5rem;
+  width:80%;
+ 
+  border: 2px solid transparent;
+  outline: none;
+  border-radius: 0.5rem;
+  padding-left: 3px;
+   background-image: linear-gradient(white, white), /* Inner white background */
+  linear-gradient(to right, #ffafc7, #73d7ee, #613915); /* Your gradient */
+  background-origin: border-box; 
+  background-clip: padding-box, border-box;
+}
+.csv-btn-1{
+   height: 2.5rem;
+  width:30%;
+ 
+  border: 2px solid transparent;
+  outline: none;
+  border-radius: 0.5rem;
+  padding-left: 3px;
+   background-image: linear-gradient(white, white), /* Inner white background */
+  linear-gradient(to right, #ffafc7, #73d7ee, #613915); /* Your gradient */
+  background-origin: border-box; 
+  background-clip: padding-box, border-box;
+   transition: background-color 0.3s ease;
+}
+.edit{
+  border: 2px solid green;
+  background-color: rgb(127, 176, 127);
+}
+.edit:hover{
+  background-color: green;
+}
+
+.t-p{
+  background-color: #ffafc7;
+}
+.t-d{
+  background-color: #FFC534;
+}
+.t-a{
+  background-color: #97DBFB;
+}
+.u-a{
+  background-color: #FD8484;
+}
+.container-fluid{
+  margin-left: 0 !important;
+
+}
+
+
+
+
+
+.timeline-container {
+  width: 100%;
+  display: flex;               /* Horizontal layout */
+  flex-wrap: wrap;             /* Wrap cards to next line if needed */
+  gap: 20px;                   /* Space between cards */
+  padding: 10px;
+ 
+  align-items: flex-start;     /* Align cards to top */
+  justify-content: flex-start; /* Align to start, can use space-evenly if you like */
+}
+
+.timeline-item {
+  display: flex;
+  flex-direction: column;      /* Dot above card */
+  align-items: center;
+  position: relative;
+  min-width: 200px;            /* Adjust card width */
+  flex: 1 1 200px;             /* Allow resizing and wrapping */
+}
+
+.timeline-dot {
+  width: 14px;
+  height: 14px;
+  background: #6c5ce7;
+  border-radius: 50%;
+  margin-bottom: 10px;         /* Space between dot and card */
+  z-index: 2;
+}
+
+.timeline-card {
+  background: #f9f9ff;
+  padding: 12px 15px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  width: 200px;                /* Adjust as needed */
+  text-align: center;
+}
+
+.timeline-card h4 {
+  margin: 0 0 5px 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+
+
+
+
+
+
+
+
